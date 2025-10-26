@@ -1,1 +1,2 @@
-# Foodie-receive-react-native-final
+# Foodie-Recipe
+Foodie Recipe App build in React Native with Expo
